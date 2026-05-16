@@ -6,7 +6,7 @@ require (
 	github.com/bmatcuk/doublestar/v4 v4.10.0
 	github.com/fsnotify/fsnotify v1.10.1
 	github.com/gdamore/tcell/v3 v3.3.0
-	github.com/tekugo/zeichenwerk v1.1.0
+	github.com/tekugo/zeichenwerk v1.1.1
 )
 
 require (
